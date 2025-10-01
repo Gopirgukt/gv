@@ -1,0 +1,82 @@
+.profile-repository-container {
+  width: 100%;
+  background-color: #0f172a;
+  min-height: 100vh;
+}
+
+.unordered-list {
+  list-style-type: none;
+}
+
+.repository-route {
+  color: white;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.responsive-container {
+  max-width: 1020px;
+  width: 80%;
+}
+
+.repositories {
+  font-size: 24px;
+}
+
+.no-repositories {
+  height: 400px;
+}
+
+.repository-div-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 70px;
+}
+
+.blue-repo-text {
+  font-size: 32px;
+  font-weight: 700;
+  color: #3b82f6;
+}
+
+.repository-empty-route {
+  display: flex;
+  justify-content: center;
+  margin-top: 70px;
+  height: 80vh;
+  align-items: center;
+}
+
+.responsive-empty-container {
+  max-width: 1020px;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+  align-items: center;
+}
+
+.failure-view-container-repositories {
+  display: flex;
+  color: white;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.profile-div {
+  display: flex;
+  align-items: center;
+}
+
+.user-profile {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  margin-right: 10px;
+}

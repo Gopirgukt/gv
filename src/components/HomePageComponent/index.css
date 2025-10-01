@@ -1,0 +1,84 @@
+.home-page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  flex-direction: column;
+  background-color: #0f172a;
+  color: #f8fafc;
+  background-size: cover;
+}
+
+.search-input {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 16px;
+  width: 458px;
+  padding: 12px;
+  border: 1px solid #424242;
+}
+
+.error {
+  border: 1px solid #dc2626;
+  border-radius: 2px;
+}
+
+.home-page-img {
+  height: 417px;
+  width: 538px;
+}
+
+.input-loader {
+  display: flex;
+}
+
+.loader-container {
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  height: 70vh;
+}
+
+.input-error-message-container {
+  margin-bottom: 70px;
+  margin-top: 70px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.search-button {
+  text-align: center;
+  background-color: #4d4d4d;
+  width: 68px;
+  height: 44px;
+  align-self: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #424242;
+  outline: none;
+  cursor: pointer;
+}
+
+.failure-view-img {
+  display: flex;
+  height: 249px;
+  align-self: center;
+  width: 449px;
+}
+
+.failure-view-container {
+  display: flex;
+  color: white;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.retry-button {
+  height: 40px;
+  width: 113px;
+}

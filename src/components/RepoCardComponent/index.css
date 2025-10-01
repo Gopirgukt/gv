@@ -1,0 +1,160 @@
+.repo-main-container {
+  text-decoration: none;
+}
+
+.repo-name {
+  color: #3b82f6;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.description {
+  color: white;
+  font-size: 14px;
+}
+
+.stars-rwo-wrapper {
+  display: flex;
+}
+.icon-text-wrapper {
+  display: flex;
+  margin-right: 10px;
+  align-items: center;
+}
+
+.count {
+  margin-left: 5px;
+}
+
+.star-icon {
+  color: gold;
+}
+.repositories-route {
+  background-color: #0f172a;
+  min-height: 100vh;
+  color: white;
+  display: block;
+}
+
+.languages-wrapper {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.language {
+  display: flex;
+  border-radius: 10px;
+  margin: 0px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  padding: 0px 4px;
+  min-width: 100px;
+  justify-content: center;
+  align-items: center;
+  height: 30px;
+}
+.language p {
+  margin: 0px;
+}
+.unordered-list {
+  list-style-type: none;
+}
+.repo-container-li {
+  cursor: pointer;
+  background-color: #ffffff0f;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.repo-container-div {
+  padding: 10px;
+  color: white;
+}
+
+.repository-name-breadcrumb {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  width: 100%;
+}
+.repositories-route {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  color: white;
+}
+.repo-details-container {
+  border: 1px solid red;
+  background-color: #ffffff0f;
+  padding: 10px;
+  border-radius: 10px;
+  width: 80%;
+  align-self: center;
+}
+
+.commits-row-wrapper {
+  display: flex;
+}
+.commits-count-container {
+  width: 200px;
+  border: 1px solid white;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 5px;
+}
+.commits-count-container p {
+  margin: 5px;
+}
+.bold-text {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.more-contributors-container {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  color: #0f172a;
+}
+.contributors-pic {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+}
+
+.contributors-avatars-wrapper {
+  display: flex;
+}
+
+.pink {
+  background-color: rgba(192, 38, 211, 0.16);
+  color: #e879f9;
+}
+
+.green {
+  background-color: rgba(34, 197, 94, 0.16);
+  color: #4ade80;
+}
+
+.blue {
+  background-color: rgba(2, 132, 199, 0.16);
+  color: #0284c7;
+}
+
+.red {
+  background-color: rgba(219, 39, 119, 0.16);
+  color: #db2777;
+}
+
+.yellow {
+  background-color: rgba(245, 158, 11, 0.16);
+  color: #f59e0b;
+}
